@@ -1,4 +1,4 @@
-// backend/routes/votes.js
+// backend/routes/votes.jss
 const express = require('express');
 const router = express.Router();
 const auth = require('../middleware/auth');
