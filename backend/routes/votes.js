@@ -13,7 +13,7 @@ const User = require('../models/User');
 router.get('/votes/my', auth, async (req, res) => {
   try {
     const voterId = req.user.id;
-
+// this i have to change
     
     const votes = await Vote.find({ voter: voterId })
       .populate('election', 'title startTime endTime')
