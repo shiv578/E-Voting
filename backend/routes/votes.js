@@ -7,7 +7,7 @@ const Candidate = require('../models/Candidate');
 const Election = require('../models/Election');
 const AuditLog = require('../models/AuditLog');
 const User = require('../models/User');
-
+ 
 
 // GET /api/votes/my  -> get all votes of current user 
 router.get('/votes/my', auth, async (req, res) => {
